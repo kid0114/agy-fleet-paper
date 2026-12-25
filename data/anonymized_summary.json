@@ -1,0 +1,696 @@
+{
+  "dataset": {
+    "date_range": {
+      "start": "2026-12-09",
+      "end": "2026-12-21"
+    },
+    "window_days": 365,
+    "total_delegated_runs": 719,
+    "priced_runs_n": 581,
+    "total_api_eq_usd": 346.221759,
+    "pools_n": 8,
+    "cache_telemetry_runs_n": 579,
+    "median_warm_cache_hit_pct": 91.69427511012329,
+    "mean_warm_cache_hit_pct": 87.90549533972847,
+    "p25_warm_cache_hit_pct": 84.20981666246632,
+    "p75_warm_cache_hit_pct": 96.13189727055729
+  },
+  "daily_timeouts": [
+    {
+      "date": "2026-12-09",
+      "total": 52,
+      "ok": 25,
+      "timeout_total": 27,
+      "timeout_rate": 0.5192307692307693,
+      "timeout_generating": 0,
+      "timeout_working": 0,
+      "timeout_in_tool": 0,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 27,
+      "dynamic_mode_runs": 0,
+      "saved_by_extension_n": 0
+    },
+    {
+      "date": "2026-12-10",
+      "total": 10,
+      "ok": 5,
+      "timeout_total": 5,
+      "timeout_rate": 0.5,
+      "timeout_generating": 0,
+      "timeout_working": 0,
+      "timeout_in_tool": 0,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 5,
+      "dynamic_mode_runs": 0,
+      "saved_by_extension_n": 0
+    },
+    {
+      "date": "2026-12-11",
+      "total": 44,
+      "ok": 28,
+      "timeout_total": 13,
+      "timeout_rate": 0.29545454545454547,
+      "timeout_generating": 6,
+      "timeout_working": 1,
+      "timeout_in_tool": 0,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 6,
+      "dynamic_mode_runs": 0,
+      "saved_by_extension_n": 0
+    },
+    {
+      "date": "2026-12-12",
+      "total": 32,
+      "ok": 20,
+      "timeout_total": 12,
+      "timeout_rate": 0.375,
+      "timeout_generating": 8,
+      "timeout_working": 2,
+      "timeout_in_tool": 2,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 0,
+      "dynamic_mode_runs": 0,
+      "saved_by_extension_n": 0
+    },
+    {
+      "date": "2026-12-13",
+      "total": 127,
+      "ok": 97,
+      "timeout_total": 21,
+      "timeout_rate": 0.16535433070866143,
+      "timeout_generating": 11,
+      "timeout_working": 7,
+      "timeout_in_tool": 3,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 0,
+      "dynamic_mode_runs": 58,
+      "saved_by_extension_n": 7
+    },
+    {
+      "date": "2026-12-14",
+      "total": 27,
+      "ok": 19,
+      "timeout_total": 2,
+      "timeout_rate": 0.07407407407407407,
+      "timeout_generating": 1,
+      "timeout_working": 1,
+      "timeout_in_tool": 0,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 0,
+      "dynamic_mode_runs": 8,
+      "saved_by_extension_n": 1
+    },
+    {
+      "date": "2026-12-15",
+      "total": 170,
+      "ok": 140,
+      "timeout_total": 20,
+      "timeout_rate": 0.11764705882352941,
+      "timeout_generating": 12,
+      "timeout_working": 6,
+      "timeout_in_tool": 2,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 0,
+      "dynamic_mode_runs": 37,
+      "saved_by_extension_n": 6
+    },
+    {
+      "date": "2026-12-16",
+      "total": 5,
+      "ok": 4,
+      "timeout_total": 1,
+      "timeout_rate": 0.2,
+      "timeout_generating": 0,
+      "timeout_working": 1,
+      "timeout_in_tool": 0,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 0,
+      "dynamic_mode_runs": 0,
+      "saved_by_extension_n": 0
+    },
+    {
+      "date": "2026-12-17",
+      "total": 86,
+      "ok": 68,
+      "timeout_total": 12,
+      "timeout_rate": 0.13953488372093023,
+      "timeout_generating": 5,
+      "timeout_working": 3,
+      "timeout_in_tool": 4,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 0,
+      "dynamic_mode_runs": 46,
+      "saved_by_extension_n": 14
+    },
+    {
+      "date": "2026-12-18",
+      "total": 32,
+      "ok": 31,
+      "timeout_total": 1,
+      "timeout_rate": 0.03125,
+      "timeout_generating": 1,
+      "timeout_working": 0,
+      "timeout_in_tool": 0,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 0,
+      "dynamic_mode_runs": 31,
+      "saved_by_extension_n": 4
+    },
+    {
+      "date": "2026-12-19",
+      "total": 70,
+      "ok": 62,
+      "timeout_total": 1,
+      "timeout_rate": 0.014285714285714285,
+      "timeout_generating": 0,
+      "timeout_working": 0,
+      "timeout_in_tool": 0,
+      "timeout_stalled": 1,
+      "timeout_unclassified": 0,
+      "dynamic_mode_runs": 60,
+      "saved_by_extension_n": 6
+    },
+    {
+      "date": "2026-12-21",
+      "total": 64,
+      "ok": 56,
+      "timeout_total": 0,
+      "timeout_rate": 0.0,
+      "timeout_generating": 0,
+      "timeout_working": 0,
+      "timeout_in_tool": 0,
+      "timeout_stalled": 0,
+      "timeout_unclassified": 0,
+      "dynamic_mode_runs": 56,
+      "saved_by_extension_n": 3
+    }
+  ],
+  "timeout_cutover": {
+    "cutover_date": "2026-12-18",
+    "pre": {
+      "n": 553,
+      "timeouts": 113,
+      "rate": 0.20433996383363473,
+      "active_classified": 75,
+      "stalled_classified": 0,
+      "unclassified": 38,
+      "saved_by_extension_n": 28
+    },
+    "post": {
+      "n": 166,
+      "timeouts": 2,
+      "rate": 0.012048192771084338,
+      "active_classified": 1,
+      "stalled_classified": 1,
+      "unclassified": 0,
+      "saved_by_extension_n": 13
+    },
+    "reduction_factor": 16.960216998191683,
+    "test": {
+      "method": "two_proportion_z_two_sided",
+      "z_stat": 5.927538245562986,
+      "p_value": 3.07509744168487e-09
+    }
+  },
+  "by_pool": [
+    {
+      "pool": "agy",
+      "n": 4,
+      "ok_n": 2,
+      "med_dur_s": 371.0,
+      "api_eq_usd": 5.376787,
+      "timeout_n": 2,
+      "priced_n": 4,
+      "cache_n": 4,
+      "med_cache_hit_pct": 76.98363978845768,
+      "p25_cache_hit_pct": 73.33072217503539,
+      "p75_cache_hit_pct": 80.89384029784206,
+      "p90_dur_s": 506.0,
+      "med_ttft_ms": 222142.0,
+      "timeout_rate": 0.5
+    },
+    {
+      "pool": "agy-3p",
+      "n": 45,
+      "ok_n": 37,
+      "med_dur_s": 114.0,
+      "api_eq_usd": 33.841441,
+      "timeout_n": 7,
+      "priced_n": 45,
+      "cache_n": 45,
+      "med_cache_hit_pct": 89.73431884614654,
+      "p25_cache_hit_pct": 84.72571630025911,
+      "p75_cache_hit_pct": 94.54053576192462,
+      "p90_dur_s": 421.40000000000003,
+      "med_ttft_ms": 83077.5,
+      "timeout_rate": 0.15555555555555556
+    },
+    {
+      "pool": "claude",
+      "n": 155,
+      "ok_n": 111,
+      "med_dur_s": 120.5,
+      "api_eq_usd": 125.097622,
+      "timeout_n": 31,
+      "priced_n": 135,
+      "cache_n": 135,
+      "med_cache_hit_pct": 92.54141662703917,
+      "p25_cache_hit_pct": 84.78172115275385,
+      "p75_cache_hit_pct": 96.16300975240185,
+      "p90_dur_s": 359.1,
+      "med_ttft_ms": 2791.0,
+      "timeout_rate": 0.2
+    },
+    {
+      "pool": "gpt-omp",
+      "n": 35,
+      "ok_n": 31,
+      "med_dur_s": 169.0,
+      "api_eq_usd": 12.837747,
+      "timeout_n": 1,
+      "priced_n": 32,
+      "cache_n": 32,
+      "med_cache_hit_pct": 89.05607644034286,
+      "p25_cache_hit_pct": 83.6832793749727,
+      "p75_cache_hit_pct": 96.24942544294765,
+      "p90_dur_s": 422.6,
+      "med_ttft_ms": 258.5,
+      "timeout_rate": 0.02857142857142857
+    },
+    {
+      "pool": "gpt-pi",
+      "n": 238,
+      "ok_n": 199,
+      "med_dur_s": 135.0,
+      "api_eq_usd": 68.628257,
+      "timeout_n": 32,
+      "priced_n": 198,
+      "cache_n": 198,
+      "med_cache_hit_pct": 87.98805187538605,
+      "p25_cache_hit_pct": 82.45284857400297,
+      "p75_cache_hit_pct": 95.18289097071897,
+      "p90_dur_s": 389.5,
+      "med_ttft_ms": 171.5,
+      "timeout_rate": 0.13445378151260504
+    },
+    {
+      "pool": "kimi",
+      "n": 160,
+      "ok_n": 113,
+      "med_dur_s": 179.5,
+      "api_eq_usd": 41.325682,
+      "timeout_n": 31,
+      "priced_n": 111,
+      "cache_n": 110,
+      "med_cache_hit_pct": 94.25069320523636,
+      "p25_cache_hit_pct": 88.76531669609709,
+      "p75_cache_hit_pct": 97.56823658025823,
+      "p90_dur_s": 505.8000000000002,
+      "med_ttft_ms": 173.0,
+      "timeout_rate": 0.19375
+    },
+    {
+      "pool": "muse",
+      "n": 52,
+      "ok_n": 36,
+      "med_dur_s": 182.0,
+      "api_eq_usd": 31.035934,
+      "timeout_n": 10,
+      "priced_n": 28,
+      "cache_n": 28,
+      "med_cache_hit_pct": 94.39254109834042,
+      "p25_cache_hit_pct": 93.06938121693558,
+      "p75_cache_hit_pct": 96.16688783458108,
+      "p90_dur_s": 361.6,
+      "med_ttft_ms": 7882.0,
+      "timeout_rate": 0.19230769230769232
+    },
+    {
+      "pool": "pi-ultra",
+      "n": 30,
+      "ok_n": 26,
+      "med_dur_s": 213.0,
+      "api_eq_usd": 28.078289,
+      "timeout_n": 1,
+      "priced_n": 28,
+      "cache_n": 27,
+      "med_cache_hit_pct": 90.97031591052055,
+      "p25_cache_hit_pct": 85.76494270773529,
+      "p75_cache_hit_pct": 95.55048753050481,
+      "p90_dur_s": 415.3,
+      "med_ttft_ms": 173.5,
+      "timeout_rate": 0.03333333333333333
+    }
+  ],
+  "by_role": [
+    {
+      "role": "advisor",
+      "n": 13,
+      "ok_n": 10,
+      "med_dur_s": 186.0,
+      "api_eq_usd": 6.945271,
+      "ok_rate": 0.7692307692307693
+    },
+    {
+      "role": "fast-task",
+      "n": 23,
+      "ok_n": 21,
+      "med_dur_s": 34.0,
+      "api_eq_usd": 2.074548,
+      "ok_rate": 0.9130434782608695
+    },
+    {
+      "role": "project-coding",
+      "n": 374,
+      "ok_n": 269,
+      "med_dur_s": 204.0,
+      "api_eq_usd": 246.157707,
+      "ok_rate": 0.7192513368983957
+    },
+    {
+      "role": "review",
+      "n": 223,
+      "ok_n": 207,
+      "med_dur_s": 82.5,
+      "api_eq_usd": 90.479235,
+      "ok_rate": 0.9282511210762332
+    },
+    {
+      "role": "scout",
+      "n": 4,
+      "ok_n": 4,
+      "med_dur_s": 62.0,
+      "api_eq_usd": 0.564998,
+      "ok_rate": 1.0
+    },
+    {
+      "role": "unknown",
+      "n": 82,
+      "ok_n": 44,
+      "med_dur_s": 240.0,
+      "api_eq_usd": 0.0,
+      "ok_rate": 0.5365853658536586
+    }
+  ],
+  "overclaim": {
+    "total_runs": 719,
+    "coding_runs_n": 498,
+    "review_runs_n": 221,
+    "reviewed_coding_n": 92,
+    "quarantined_verdicts_n": 6,
+    "orchestrator_overclaim_n": 14,
+    "reviewed_claimed_clean_n": 62,
+    "orchestrator_overclaim_rate": 0.2258,
+    "orchestrator_stricter_n": 7,
+    "disagreement_n": 21,
+    "reviewed_both_n": 84,
+    "disagreement_rate": 0.25,
+    "basis_counts": {
+      "review_run": 221,
+      "user_override": 1,
+      "orchestrator_stricter": 7,
+      "reviewed_agreed": 63,
+      "reviewer_downgraded": 14,
+      "reviewer_only": 8,
+      "auto_exit": 61,
+      "orchestrator_only": 72,
+      "unrated": 272
+    },
+    "claimed_counts": {
+      "clean": 211,
+      "rework": 25,
+      "takeover": 1,
+      "fail": 77,
+      "unrated": 405
+    },
+    "combined_counts": {
+      "clean": 118,
+      "rework": 43,
+      "takeover": 1,
+      "fail": 64,
+      "unrated": 493
+    },
+    "recent_200_summary": {
+      "total_runs": 200,
+      "coding_runs_n": 129,
+      "review_runs_n": 71,
+      "reviewed_coding_n": 83,
+      "quarantined_verdicts_n": 6,
+      "orchestrator_overclaim_n": 12,
+      "reviewed_claimed_clean_n": 54,
+      "orchestrator_overclaim_rate": 0.2222,
+      "orchestrator_stricter_n": 6,
+      "disagreement_n": 18,
+      "reviewed_both_n": 75,
+      "disagreement_rate": 0.24,
+      "basis_counts": {
+        "review_run": 71,
+        "user_override": 1,
+        "orchestrator_stricter": 6,
+        "reviewed_agreed": 57,
+        "reviewer_downgraded": 12,
+        "reviewer_only": 8,
+        "auto_exit": 1,
+        "orchestrator_only": 29,
+        "unrated": 15
+      },
+      "claimed_counts": {
+        "clean": 144,
+        "rework": 25,
+        "takeover": 0,
+        "fail": 3,
+        "unrated": 28
+      },
+      "combined_counts": {
+        "clean": 70,
+        "rework": 41,
+        "takeover": 0,
+        "fail": 3,
+        "unrated": 86
+      }
+    },
+    "explicit_workflow_summary": {
+      "total_runs": 205,
+      "coding_runs_n": 132,
+      "review_runs_n": 73,
+      "reviewed_coding_n": 92,
+      "quarantined_verdicts_n": 6,
+      "orchestrator_overclaim_n": 14,
+      "reviewed_claimed_clean_n": 62,
+      "orchestrator_overclaim_rate": 0.2258,
+      "orchestrator_stricter_n": 7,
+      "disagreement_n": 21,
+      "reviewed_both_n": 84,
+      "disagreement_rate": 0.25,
+      "basis_counts": {
+        "review_run": 73,
+        "user_override": 1,
+        "orchestrator_stricter": 7,
+        "reviewed_agreed": 63,
+        "reviewer_downgraded": 14,
+        "reviewer_only": 8,
+        "auto_exit": 1,
+        "orchestrator_only": 28,
+        "unrated": 10
+      },
+      "claimed_counts": {
+        "clean": 152,
+        "rework": 25,
+        "takeover": 0,
+        "fail": 5,
+        "unrated": 23
+      },
+      "combined_counts": {
+        "clean": 75,
+        "rework": 43,
+        "takeover": 0,
+        "fail": 4,
+        "unrated": 83
+      }
+    },
+    "all_time_summary": {
+      "total_runs": 719,
+      "coding_runs_n": 498,
+      "review_runs_n": 221,
+      "reviewed_coding_n": 92,
+      "quarantined_verdicts_n": 6,
+      "orchestrator_overclaim_n": 14,
+      "reviewed_claimed_clean_n": 62,
+      "orchestrator_overclaim_rate": 0.2258,
+      "orchestrator_stricter_n": 7,
+      "disagreement_n": 21,
+      "reviewed_both_n": 84,
+      "disagreement_rate": 0.25,
+      "basis_counts": {
+        "review_run": 221,
+        "user_override": 1,
+        "orchestrator_stricter": 7,
+        "reviewed_agreed": 63,
+        "reviewer_downgraded": 14,
+        "reviewer_only": 8,
+        "auto_exit": 61,
+        "orchestrator_only": 72,
+        "unrated": 272
+      },
+      "claimed_counts": {
+        "clean": 211,
+        "rework": 25,
+        "takeover": 1,
+        "fail": 77,
+        "unrated": 405
+      },
+      "combined_counts": {
+        "clean": 118,
+        "rework": 43,
+        "takeover": 1,
+        "fail": 64,
+        "unrated": 493
+      }
+    },
+    "all_time_explicit_workflow_summary": {
+      "total_runs": 205,
+      "coding_runs_n": 132,
+      "review_runs_n": 73,
+      "reviewed_coding_n": 92,
+      "quarantined_verdicts_n": 6,
+      "orchestrator_overclaim_n": 14,
+      "reviewed_claimed_clean_n": 62,
+      "orchestrator_overclaim_rate": 0.2258,
+      "orchestrator_stricter_n": 7,
+      "disagreement_n": 21,
+      "reviewed_both_n": 84,
+      "disagreement_rate": 0.25,
+      "basis_counts": {
+        "review_run": 73,
+        "user_override": 1,
+        "orchestrator_stricter": 7,
+        "reviewed_agreed": 63,
+        "reviewer_downgraded": 14,
+        "reviewer_only": 8,
+        "auto_exit": 1,
+        "orchestrator_only": 28,
+        "unrated": 10
+      },
+      "claimed_counts": {
+        "clean": 152,
+        "rework": 25,
+        "takeover": 0,
+        "fail": 5,
+        "unrated": 23
+      },
+      "combined_counts": {
+        "clean": 75,
+        "rework": 43,
+        "takeover": 0,
+        "fail": 4,
+        "unrated": 83
+      }
+    },
+    "scopes": {
+      "summary": "365-day delegated export cohort",
+      "recent_200_summary": "latest 200 exported runs; verdict validation uses full export cohort",
+      "explicit_workflow_summary": "exported runs with valid explicit workflow identifiers",
+      "all_time_summary": "all delegated ledger history; no date or count limit",
+      "all_time_explicit_workflow_summary": "all-time delegated runs with valid explicit workflow identifiers"
+    },
+    "composition_coverage": {
+      "ledger_runs_n": 719,
+      "explicit_workflows_n": 38,
+      "in_window_workflows_n": 38,
+      "excluded_incomplete_workflows_n": 9,
+      "excluded_no_reviewer_workflows_n": 7,
+      "excluded_no_executor_workflows_n": 4,
+      "out_of_window_workflows_n": 0,
+      "unlinked_runs_n": 514,
+      "excluded_corrupt_n": 0,
+      "excluded_corrupt_runs_n": 0,
+      "excluded_corrupt_workflows_n": 0,
+      "orphan_workflow_events_n": 0,
+      "inferred_candidate_traces_n": 63,
+      "complete_workflows_n": 29,
+      "closed_complete_workflows_n": 28,
+      "unclosed_complete_workflows_n": 1,
+      "unclosed_rate": 0.0345,
+      "missing_r1_verdict_n": 5,
+      "round_transition_without_verdict_n": 5,
+      "provenance": "explicit_plus_inferred",
+      "corrupt_reasons": {},
+      "fpcr_bounds": {
+        "delivered_n": 26,
+        "eligible_n": 21,
+        "missing_n": 5,
+        "observed": 0.3333,
+        "lower": 0.2692,
+        "upper": 0.4615
+      }
+    }
+  },
+  "cli_history_totals": {
+    "by_provider": [
+      {
+        "provider": "agy",
+        "turns": 19195,
+        "tokens_m": 6365.048976,
+        "api_eq_usd": 1799.212715
+      },
+      {
+        "provider": "agy-3p",
+        "turns": 1056,
+        "tokens_m": 197.012466,
+        "api_eq_usd": 86.18746
+      },
+      {
+        "provider": "claude",
+        "turns": 5232,
+        "tokens_m": 745.201735,
+        "api_eq_usd": 626.659931
+      },
+      {
+        "provider": "colab",
+        "turns": 252,
+        "tokens_m": 16.985317,
+        "api_eq_usd": 0.0
+      },
+      {
+        "provider": "gpt",
+        "turns": 17300,
+        "tokens_m": 1698.685576,
+        "api_eq_usd": 488.34905
+      },
+      {
+        "provider": "grok",
+        "turns": 1105,
+        "tokens_m": 146.537879,
+        "api_eq_usd": 138.765813
+      },
+      {
+        "provider": "kimi",
+        "turns": 8691,
+        "tokens_m": 1022.146349,
+        "api_eq_usd": 148.568712
+      },
+      {
+        "provider": "mtplx",
+        "turns": 3143,
+        "tokens_m": 142.330726,
+        "api_eq_usd": 0.0
+      },
+      {
+        "provider": "muse",
+        "turns": 2067,
+        "tokens_m": 228.604948,
+        "api_eq_usd": 56.728235
+      }
+    ],
+    "grand_total": {
+      "turns": 58041,
+      "tokens_m": 10562.553972,
+      "api_eq_usd": 3344.471917
+    }
+  },
+  "pii_audit": {
+    "passed": true,
+    "hits": 0,
+    "files_scanned": 3
+  }
+}
