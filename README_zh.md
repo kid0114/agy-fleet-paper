@@ -2,6 +2,8 @@
 
 [English](README.md) | [简体中文](README_zh.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25654099.svg)](https://doi.org/10.5281/zenodo.25654099)
+
 本仓库是 **YieldFleet 技术报告**（*YieldFleet: Anti-Spoilage Routing for Multi-Subscription Coding Agents*）的配套仓库。生产遥测记录显示，动态超时切换后超时率从 **20.43% 降至 1.20%**，热缓存命中中位数达到 **91.7%**，跨家族审查将执行器自称干净的已审运行中的 **22.6%** 降级。YieldFleet 的核心目标是对多订阅编码智能体池做**易逝产能收益管理（perishable-capacity yield management）**与**动态边际效用对齐（dynamic marginal-utility alignment）**：在滚动影子价格下，于订阅额度授权有效期内把模型能力与任务的边际价值匹配起来，充分利用即将重置清零的产能。它是一套面向 5 小时 / 7 天滚动窗口多订阅池的动态产能调度机制，与静态压缩 token 的路由器有本质区别。共享本地账本与仪表盘实时同步工作进程状态、心跳、仅观测的原生 Antigravity 遥测及 5h/7d 余量，展示质量–延迟–配额前沿上的边际收益，在轻量、更快或即将到期的池已足够时节省高阶模型用量，无需手动固定模型。`Pareto` 与 `Combos` 展示不同任务的 `orchestrator -> executor -> reviewer` 组合表现及跨家族审查优势；v1 线上 `_score` 仅在经验贝叶斯与滚动影子价格下自动进行逐角色候选排序，不在单次调用中联合优化 `(executor, reviewer)`（[第 7.2(2) 节](paper/report.md#72-v1-modeling-assumptions-and-calibration-boundaries)）。
 
 YieldFleet 将滚动窗口配额管理、防过期调度（anti-spoilage scheduling）、生存感知动态超时控制、热 KV 缓存亲和与有界跨家族审查结合在一起。右删失生存分析用于估计执行风险，经验贝叶斯质量估计与期望成本（expected-cost）评分共同权衡可靠性、排队等待、返工以及稀缺或即将到期的产能。订阅计费的经济学决定了未用完的周额度在重置时归零，而突发额度耗尽带来的往往是硬性冷却，而非边际价格的小幅上调。
@@ -119,9 +121,11 @@ YieldFleet 只调度操作者本人在其自有订阅及服务商适用条款授
 @misc{yieldfleet2026,
   title        = {{YieldFleet}: Rolling-Window Anti-Spoilage Dynamic Routing
                   \& Execution Survival Control for Multi-Subscription Coding Agents},
+  author       = {kid0114},
   year         = {2026},
   howpublished = {Technical Report v1},
-  url          = {https://github.com/kid0114/agy-fleet-paper},
-  note         = {Companion implementation: https://github.com/kid0114/agy-fleet}
+  doi          = {10.5281/zenodo.25654099},
+  url          = {https://doi.org/10.5281/zenodo.25654099},
+  note         = {v1.0.0 snapshot DOI: 10.5281/zenodo.25654100; GitHub: https://github.com/kid0114/agy-fleet-paper; implementation: https://github.com/kid0114/agy-fleet}
 }
 ```

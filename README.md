@@ -2,6 +2,8 @@
 
 [English](README.md) | [简体中文](README_zh.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25654099.svg)](https://doi.org/10.5281/zenodo.25654099)
+
 This repository accompanies the **YieldFleet technical report** on anti-spoilage routing for multi-subscription coding agents. Production telemetry records timeouts falling from **20.43% to 1.20%**, a **91.7%** median warm-cache hit rate, and cross-family review downgrading **22.6%** of reviewed orchestrator-claimed-clean runs. The organizing objective is **perishable-capacity yield management** and **dynamic marginal-utility alignment**, not static token-cutting: match model capability to a task's marginal value under rolling shadow prices before authorized subscription capacity expires. Real-time ledger/dashboard synchronization of worker states, heartbeats, observation-only native Antigravity telemetry, and 5h/7d headroom exposes quality–latency–quota marginal returns, conserving higher-tier usage where lighter, faster, or expiring pools suffice without manual pinning. `Pareto` and `Combos` surface task-specific `orchestrator -> executor -> reviewer` performance and cross-family review advantages; v1 live `_score` automates empirical-Bayes per-role ranking under rolling shadow prices, not joint `(executor, reviewer)` co-optimization ([Section 7.2(2)](paper/report.md#72-v1-modeling-assumptions-and-calibration-boundaries)).
 
 YieldFleet combines rolling-window quota management, anti-spoilage scheduling, survival-aware dynamic timeout control, warm KV-cache affinity, and bounded cross-family review. Right-censored survival analysis estimates execution risk; empirical-Bayes quality estimates and expected-cost scoring balance reliability, waiting, rework, and scarce or expiring capacity. Subscription economics makes unused weekly allowance worthless at reset, while burst exhaustion can impose a hard cooldown rather than a marginal price increase.
@@ -119,9 +121,11 @@ Use the following BibTeX entry to cite the companion technical report and reprod
 @misc{yieldfleet2026,
   title        = {{YieldFleet}: Rolling-Window Anti-Spoilage Dynamic Routing
                   \& Execution Survival Control for Multi-Subscription Coding Agents},
+  author       = {kid0114},
   year         = {2026},
   howpublished = {Technical Report v1},
-  url          = {https://github.com/kid0114/agy-fleet-paper},
-  note         = {Companion implementation: https://github.com/kid0114/agy-fleet}
+  doi          = {10.5281/zenodo.25654099},
+  url          = {https://doi.org/10.5281/zenodo.25654099},
+  note         = {v1.0.0 snapshot DOI: 10.5281/zenodo.25654100; GitHub: https://github.com/kid0114/agy-fleet-paper; implementation: https://github.com/kid0114/agy-fleet}
 }
 ```
