@@ -1,0 +1,24 @@
+{
+  "title": "YieldFleet: Rolling-Window Anti-Spoilage Dynamic Routing & Execution Survival Control for Multi-Subscription Coding Agents",
+  "description": "Technical Report v1 and zero-API-cost reproducibility artifacts for YieldFleet (Antigravity plugin: agy-fleet, standalone CLI: yf/aw, native Pi Package). Evaluates rolling 5h/7d multi-subscription quota routing, perishable-capacity yield management, right-censored Gamma-Exponential/Lomax survival timeout control, warm KV-cache affinity, bounded two-round cross-family review, and real-time Pareto marginal-utility / workflow-combination observability across three evidence layers: 719 production runs (8 pools, 58,041 CLI turns), trace-calibrated fleet-sim discrete-event simulation (20 seeds x 500 tasks, 216 h), and offline replay of 3,095 public CodeRouterBench tasks at zero API spend.",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "creators": [
+    {
+      "name": "kid0114"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "LLM routing",
+    "coding agents",
+    "subscription economics",
+    "rolling-window quota control",
+    "anti-spoilage scheduling",
+    "survival analysis",
+    "empirical Bayes",
+    "KV-cache locality",
+    "CodeRouterBench"
+  ]
+}
