@@ -107,11 +107,11 @@ Full reproduction writes generated artifacts. It does not collect new production
 | `scripts/` | Trace export, simulation, benchmark replay, figure generation, and bundled offline self-test scripts. |
 | `reproduce.sh` | Top-level offline verification and regeneration driver. |
 
-Live routing implementation modules discussed in the report belong to the separate YieldFleet implementation repository (`https://github.com/kid0114/agy-fleet`); do not assume they are shipped in this companion checkout.
+Live routing implementation modules discussed in the report belong to the separate YieldFleet implementation repository (`https://github.com/kid0114/yieldfleet`); do not assume they are shipped in this companion checkout.
 
 ## Authorized-Use Compliance Boundary
 
-YieldFleet schedules only capacity the operator is authorized to use under their own subscriptions and applicable provider terms. It does **not** share accounts, resell access, bypass rate limits, or evade provider safeguards. Shared-account aliases represent the same underlying authorized capacity and must respect its aggregate limits; they are not independent quota allowances. Operators remain responsible for access permissions, privacy, and provider-policy compliance. Expiring capacity never justifies unauthorized access or prohibited automation.
+YieldFleet schedules only capacity the operator is authorized to use under their own subscriptions and applicable provider terms. No reverse proxy, API relay, or client fork is used: YieldFleet invokes each operator's own logged-in official CLIs directly. It does **not** share accounts, resell access, bypass rate limits, or evade provider safeguards. Shared-account aliases represent the same underlying authorized capacity and must respect its aggregate limits; they are not independent quota allowances. Operators remain responsible for access permissions, privacy, and provider-policy compliance. Expiring capacity never justifies unauthorized access or prohibited automation.
 
 ## Citation
 
@@ -126,6 +126,6 @@ Use the following BibTeX entry to cite the companion technical report and reprod
   howpublished = {Technical Report v1},
   doi          = {10.5281/zenodo.25654099},
   url          = {https://doi.org/10.5281/zenodo.25654099},
-  note         = {v1.0.0 snapshot DOI: 10.5281/zenodo.25654100; GitHub: https://github.com/kid0114/agy-fleet-paper; implementation: https://github.com/kid0114/agy-fleet}
+  note         = {v1.0.0 snapshot DOI: 10.5281/zenodo.25654100; GitHub: https://github.com/kid0114/agy-fleet-paper; implementation: https://github.com/kid0114/yieldfleet}
 }
 ```
